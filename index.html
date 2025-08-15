@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Robot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        <div id="ui-container">
+            <div id="start-screen">
+                <h1>Flappy Robot</h1>
+                <p>Click or Press Space to Start</p>
+            </div>
+            <div id="game-over-screen" class="hidden">
+                <h1>Game Over</h1>
+                <p>Your Score: <span id="final-score">0</span></p>
+                <button id="restart-button">Restart</button>
+            </div>
+            <div id="score-display" class="hidden">Score: <span id="score">0</span></div>
+            <div id="high-score-display" class="hidden">High Score: <span id="high-score">0</span></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
